@@ -59,3 +59,5 @@ but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY o
 PURPOSE.
 
 AxisEQ uses [JUCE](https://juce.com) under the AGPLv3, the VST 3 SDK (MIT) and LV2 (ISC).
+
+Developed with the help of LLM coding tools.
